@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GameExplorer" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/explorer_background</item>
+        <item name="android:colorAccent">@color/explorer_accent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <color name="explorer_background">#10131A</color>
+    <color name="explorer_accent">#CEF38E</color>
+</resources>

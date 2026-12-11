@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Game Explorer</string>
+    <string name="catalog_title">Каталог игр</string>
+    <string name="search_hint">Поиск по названию</string>
+    <string name="clear_search">Очистить поиск</string>
+    <string name="search_scope">Поиск по загруженным играм</string>
+    <string name="search_continue">Искать дальше</string>
+    <string name="no_search_results">Совпадений пока нет</string>
+    <string name="no_games">В каталоге пока нет игр</string>
+    <string name="catalog_error">Не удалось загрузить каталог</string>
+    <string name="refresh_error">Не удалось обновить каталог</string>
+    <string name="append_error">Не удалось загрузить больше игр</string>
+    <string name="retry">Повторить</string>
+    <string name="refresh">Обновить</string>
+    <string name="loading">Загрузка игр</string>
+    <string name="details">Об игре</string>
+    <string name="details_unavailable">Информация об игре недоступна</string>
+    <string name="back_to_catalog">Назад в каталог</string>
+    <string name="screenshots">Скриншоты</string>
+    <string name="screenshots_empty">Скриншотов пока нет</string>
+    <string name="screenshot_description">Скриншот %1$d игры %2$s</string>
+    <string name="genres">Жанры</string>
+    <string name="platforms">Платформы</string>
+    <string name="tags">Теги</string>
+    <string name="no_metadata">Нет данных</string>
+</resources>
